@@ -8,11 +8,11 @@
     "specialists": {
         "http_f": {
             "model": "LR one-vs-normal",
-            "threshold": 0.2941718995571137
+            "threshold": 0.29417061805725103
         },
         "udp_reaper_w": {
             "model": "LR one-vs-normal",
-            "threshold": 0.9922778606414796
+            "threshold": 0.9922767281532289
         },
         "tcp_w32_w": {
             "model": "LR one-vs-normal + hard-negative mining",
